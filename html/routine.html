@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Routine | Student Daily Planner</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body data-page="routine">
+
+<header class="topbar">
+    <div class="logo">Student Daily Planner</div>
+    <nav class="nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="notes.html">Notes</a>
+        <a href="routine.html">Routine</a>
+        <a href="teachers.html">Teachers</a>
+        <a href="tasks.html">Tasks</a>
+        <a href="../php/logout.php" class="logout">Logout</a>
+    </nav>
+</header>
+
+<main class="container">
+    <section>
+        <h1>Class Routine</h1>
+        <form method="post" action="../php/add_routine.php" class="card">
+            <label>Day*
+                <select name="day" required>
+                    <option value="">Select day</option>
+                    <option>Monday</option>
+                    <option>Tuesday</option>
+                    <option>Wednesday</option>
+                    <option>Thursday</option>
+                    <option>Friday</option>
+                    <option>Saturday</option>
+                    <option>Sunday</option>
+                </select>
+            </label>
+            <label>Subject*
+                <input type="text" name="subject" required />
+            </label>
+            <label>Teacher
+                <input type="text" name="teacher" />
+            </label>
+            <label>Time*
+                <input type="time" name="time" required />
+            </label>
+            <label>Room
+                <input type="text" name="room" />
+            </label>
+            <button type="submit" class="btn primary">Add Class</button>
+        </form>
+
+        <div id="routineContainer" style="margin-top:1rem;"></div>
+    </section>
+</main>
+<script src="../assets/js/app.js"></script>
+</body>
+</html>
