@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <title>Tasks | Student Daily Planner</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body data-page="tasks">
 
@@ -16,26 +16,30 @@
         <a href="routine.html">Routine</a>
         <a href="teachers.html">Teachers</a>
         <a href="tasks.html">Tasks</a>
-        <a href="../php/logout.php" class="logout">Logout</a>
+        <a href="php/logout.php" class="logout">Logout</a>
     </nav>
 </header>
 
 <main class="container">
     <section>
         <h1>Tasks & Homework</h1>
-        <form method="post" action="../php/add_task.php" class="card">
+
+        <form method="post" action="php/add_task.php" class="card">
             <label>Task title*
                 <input type="text" name="title" required />
             </label>
+
             <label>Due date
                 <input type="date" name="due_date" />
             </label>
+
             <button type="submit" class="btn primary">Add Task</button>
         </form>
 
         <div id="tasksContainer" style="margin-top:1rem;"></div>
     </section>
 </main>
-<script src="../assets/js/app.js"></script>
+
+<script src="assets/js/app.js"></script>
 </body>
 </html>
