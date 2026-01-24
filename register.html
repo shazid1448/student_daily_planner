@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Register | Student Daily Planner</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body class="auth-body" data-page="register">
+<div class="auth-wrapper">
+    <h1>Student Daily Planner</h1>
+    <h2>Register</h2>
+    <div id="messageBox"></div>
+    <form method="post" action="../php/register.php" class="card">
+        <label>Full Name*
+            <input type="text" name="name" required />
+        </label>
+        <label>Email*
+            <input type="email" name="email" required />
+        </label>
+        <label>Class / Department
+            <input type="text" name="class" />
+        </label>
+        <label>Phone
+            <input type="text" name="phone" />
+        </label>
+        <label>Password*
+            <div class="password-wrapper">
+                <input type="password" name="password" id="regPassword" required />
+                <button type="button" class="toggle-btn" onclick="togglePassword('regPassword', this)">Show</button>
+            </div>
+        </label>
+        <label>Confirm Password*
+            <div class="password-wrapper">
+                <input type="password" name="confirm_password" id="regConfirmPassword" required />
+                <button type="button" class="toggle-btn" onclick="togglePassword('regConfirmPassword', this)">Show</button>
+            </div>
+        </label>
+        <button type="submit" class="btn primary">Register</button>
+        <p class="small">Already have an account? <a href="index.html">Login</a></p>
+    </form>
+</div>
+<script src="../assets/js/app.js"></script>
+</body>
+</html>
