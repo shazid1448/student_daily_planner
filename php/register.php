@@ -2,7 +2,7 @@
 require_once 'db.php';
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
-    header('Location: ../html/register.html');
+    header('Location: html/register.html');
     exit();
 }
 
@@ -14,17 +14,17 @@ $class    = trim($_POST['class'] ?? '');
 $phone    = trim($_POST['phone'] ?? '');
 
 if ($name === '' || $email === '' || $password === '' || $confirm === '') {
-    header('Location: ../html/register.html?error=' . urlencode('Please fill all required fields.'));
+    header('Location: html/register.html?error=' . urlencode('Please fill all required fields.'));
     exit();
 }
 
 if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
-    header('Location: ../html/register.html?error=' . urlencode('Invalid email format.'));
+    header('Location: html/register.html?error=' . urlencode('Invalid email format.'));
     exit();
 }
 
 if ($password !== $confirm) {
-    header('Location: ../html/register.html?error=' . urlencode('Passwords do not match.'));
+    header('Location: html/register.html?error=' . urlencode('Passwords do not match.'));
     exit();
 }
 
@@ -34,7 +34,7 @@ $stmt->execute();
 $stmt->store_result();
 if ($stmt->num_rows > 0) {
     $stmt->close();
-    header('Location: ../html/register.html?error=' . urlencode('Email already registered.'));
+    header('Location: html/register.html?error=' . urlencode('Email already registered.'));
     exit();
 }
 $stmt->close();
