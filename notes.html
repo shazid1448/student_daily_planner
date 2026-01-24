@@ -1,43 +1,41 @@
+<!-- notes.html -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8" />
-    <title>Notes | Student Daily Planner</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="assets/css/style.css" />
+  <meta charset="UTF-8" />
+  <title>Notes | Student Daily Planner</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body data-page="notes">
 
 <header class="topbar">
-    <div class="logo">Student Daily Planner</div>
-    <nav class="nav">
-        <a href="dashboard.html">Dashboard</a>
-        <a href="notes.html">Notes</a>
-        <a href="routine.html">Routine</a>
-        <a href="teachers.html">Teachers</a>
-        <a href="tasks.html">Tasks</a>
-        <a href="php/logout.php" class="logout">Logout</a>
-    </nav>
+  <div class="logo">Student Daily Planner</div>
+  <nav class="nav">
+    <a href="dashboard.html">Dashboard</a>
+    <a href="notes.html">Notes</a>
+    <a href="routine.html">Routine</a>
+    <a href="teachers.html">Teachers</a>
+    <a href="tasks.html">Tasks</a>
+    <a href="#" id="logoutLink" class="logout">Logout</a>
+  </nav>
 </header>
 
 <main class="container">
-    <section>
-        <h1>Notes</h1>
+  <section>
+    <h1>Notes</h1>
+    <form id="noteForm" class="card">
+      <label>Title
+        <input type="text" id="noteTitle" />
+      </label>
+      <label>Content
+        <textarea id="noteContent" rows="4"></textarea>
+      </label>
+      <button type="submit" class="btn primary">Add Note</button>
+    </form>
 
-        <form method="post" action="php/add_note.php" class="card">
-            <label>Title
-                <input type="text" name="title" />
-            </label>
-
-            <label>Content
-                <textarea name="content" rows="4"></textarea>
-            </label>
-
-            <button type="submit" class="btn primary">Add Note</button>
-        </form>
-
-        <div id="notesContainer" style="margin-top:1rem;"></div>
-    </section>
+    <div id="notesContainer" style="margin-top:1rem;"></div>
+  </section>
 </main>
 
 <script src="assets/js/app.js"></script>
