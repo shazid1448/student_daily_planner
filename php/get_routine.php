@@ -34,7 +34,7 @@ $result = $stmt->get_result();
             <td><?php echo htmlspecialchars($row['subject']); ?></td>
             <td><?php echo htmlspecialchars($row['teacher']); ?></td>
             <td><?php echo htmlspecialchars($row['room']); ?></td>
-            <td><a class="btn small danger" href="../php/delete_routine.php?id=<?php echo $row['id']; ?>" onclick="return confirm('Delete this class?');">Delete</a></td>
+            <td><a class="btn small danger" href="php/delete_routine.php?id=<?php echo $row['id']; ?>" onclick="return confirm('Delete this class?');">Delete</a></td>
         </tr>
     <?php endwhile; ?>
 <?php endif; ?>
