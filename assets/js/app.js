@@ -92,7 +92,7 @@ function checkAuthAndInit() {
         return;
     }
 
-    fetch("../php/auth_check.php")
+    fetch("php/auth_check.php")
         .then(res => res.json())
         .then(data => {
             if (!data.logged_in) {
@@ -120,18 +120,12 @@ function checkAuthAndInit() {
         .catch(() => {
             window.location.href = "index.html?error=" + encodeURIComponent("Session error. Please login again.");
         });
-
-    if (page === "dashboard") {
-        updateClock();
-        setInterval(updateClock, 1000);
-        buildMiniCalendar();
-    }
 }
 
 function loadNotes() {
     const container = document.getElementById("notesContainer");
     if (!container) return;
-    fetch("../php/get_notes.php")
+    fetch("php/get_notes.php")
         .then(res => res.text())
         .then(html => { container.innerHTML = html; });
 }
@@ -139,7 +133,7 @@ function loadNotes() {
 function loadTeachers() {
     const container = document.getElementById("teachersContainer");
     if (!container) return;
-    fetch("../php/get_teachers.php")
+    fetch("php/get_teachers.php")
         .then(res => res.text())
         .then(html => { container.innerHTML = html; });
 }
@@ -147,7 +141,7 @@ function loadTeachers() {
 function loadRoutine() {
     const container = document.getElementById("routineContainer");
     if (!container) return;
-    fetch("../php/get_routine.php")
+    fetch("php/get_routine.php")
         .then(res => res.text())
         .then(html => { container.innerHTML = html; });
 }
@@ -155,7 +149,7 @@ function loadRoutine() {
 function loadTasks() {
     const container = document.getElementById("tasksContainer");
     if (!container) return;
-    fetch("../php/get_tasks.php")
+    fetch("php/get_tasks.php")
         .then(res => res.text())
         .then(html => { container.innerHTML = html; });
 }
