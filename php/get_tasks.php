@@ -31,9 +31,9 @@ $result = $stmt->get_result();
             <td><?php echo htmlspecialchars(ucfirst($row['status'])); ?></td>
             <td>
                 <?php if ($row['status'] !== 'done'): ?>
-                    <a class="btn small" href="../php/complete_task.php?id=<?php echo $row['id']; ?>">Mark done</a>
+                    <a class="btn small" href="php/complete_task.php?id=<?php echo $row['id']; ?>">Mark done</a>
                 <?php endif; ?>
-                <a class="btn small danger" href="../php/delete_task.php?id=<?php echo $row['id']; ?>" onclick="return confirm('Delete this task?');">Delete</a>
+                <a class="btn small danger" href="php/delete_task.php?id=<?php echo $row['id']; ?>" onclick="return confirm('Delete this task?');">Delete</a>
             </td>
         </tr>
     <?php endwhile; ?>
