@@ -2,7 +2,7 @@
 require_once 'db.php';
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
-    header('Location: ../html/index.html');
+    header('Location: index.html');
     exit();
 }
 
@@ -10,7 +10,7 @@ $email    = trim($_POST['email'] ?? '');
 $password = $_POST['password'] ?? '';
 
 if ($email === '' || $password === '') {
-    header('Location: ../html/index.html?error=' . urlencode('Please enter email and password.'));
+    header('Location: index.html?error=' . urlencode('Please enter email and password.'));
     exit();
 }
 
@@ -23,10 +23,11 @@ if ($stmt->fetch() && password_verify($password, $hash)) {
     $_SESSION['user_id'] = $id;
     $_SESSION['name']    = $name;
     $stmt->close();
-    header('Location: ../html/dashboard.html');
+    header('Location: dashboard.html');
     exit();
 }
+
 $stmt->close();
-header('Location: ../html/index.html?error=' . urlencode('Invalid email or password.'));
+header('Location: index.html?error=' . urlencode('Invalid email or password.'));
 exit();
 ?>
