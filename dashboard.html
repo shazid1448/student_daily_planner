@@ -1,60 +1,61 @@
+<!-- dashboard.html -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8" />
-    <title>Dashboard | Student Daily Planner</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="assets/css/style.css" />
+  <meta charset="UTF-8" />
+  <title>Dashboard | Student Daily Planner</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body data-page="dashboard">
 
 <header class="topbar">
-    <div class="logo">Student Daily Planner</div>
-    <nav class="nav">
-        <a href="dashboard.html">Dashboard</a>
-        <a href="notes.html">Notes</a>
-        <a href="routine.html">Routine</a>
-        <a href="teachers.html">Teachers</a>
-        <a href="tasks.html">Tasks</a>
-        <a href="php/logout.php" class="logout">Logout</a>
-    </nav>
+  <div class="logo">Student Daily Planner</div>
+  <nav class="nav">
+    <a href="dashboard.html">Dashboard</a>
+    <a href="notes.html">Notes</a>
+    <a href="routine.html">Routine</a>
+    <a href="teachers.html">Teachers</a>
+    <a href="tasks.html">Tasks</a>
+    <a href="#" id="logoutLink" class="logout">Logout</a>
+  </nav>
 </header>
 
 <main class="container">
-    <section class="grid">
-        <div class="card clock-card">
-            <h2>Current Time</h2>
-            <div id="digitalClock" class="clock-display">--:--:--</div>
-            <div id="currentDate" class="date-display"></div>
-        </div>
+  <section class="grid">
+    <div class="card clock-card">
+      <h2>Current Time</h2>
+      <div id="digitalClock" class="clock-display">--:--:--</div>
+      <div id="currentDate" class="date-display"></div>
+    </div>
 
-        <div class="card calendar-card">
-            <h2>Mini Calendar</h2>
-            <div id="miniCalendar"></div>
-        </div>
+    <div class="card calendar-card">
+      <h2>Mini Calendar</h2>
+      <div id="miniCalendar"></div>
+    </div>
 
-        <div class="card">
-            <h2>Quick Actions</h2>
-            <div class="quick-actions">
-                <a href="notes.html" class="btn">Notes</a>
-                <a href="routine.html" class="btn">Routine</a>
-                <a href="teachers.html" class="btn">Teachers</a>
-                <a href="tasks.html" class="btn">Tasks</a>
-            </div>
-        </div>
+    <div class="card">
+      <h2>Quick Actions</h2>
+      <div class="quick-actions">
+        <a href="notes.html" class="btn">Notes</a>
+        <a href="routine.html" class="btn">Routine</a>
+        <a href="teachers.html" class="btn">Teachers</a>
+        <a href="tasks.html" class="btn">Tasks</a>
+      </div>
+    </div>
 
-        <div class="card">
-            <h2 id="welcomeTitle">Welcome 👋</h2>
-            <p>Use this dashboard to organize your daily study life. You can:</p>
-            <ul>
-                <li>Create and manage your <strong>class routine</strong></li>
-                <li>Save <strong>important notes</strong></li>
-                <li>Keep a <strong>teacher contact list</strong></li>
-                <li>Track your <strong>tasks & homework</strong></li>
-                <li>See the <strong>current time and date</strong> at a glance</li>
-            </ul>
-        </div>
-    </section>
+    <div class="card">
+      <h2 id="welcomeTitle">Welcome 👋</h2>
+      <p>Use this dashboard to organize your daily study life. You can:</p>
+      <ul>
+        <li>Create and manage your <strong>class routine</strong></li>
+        <li>Save <strong>important notes</strong></li>
+        <li>Keep a <strong>teacher contact list</strong></li>
+        <li>Track your <strong>tasks & homework</strong></li>
+        <li>See the <strong>current time and date</strong> at a glance</li>
+      </ul>
+    </div>
+  </section>
 </main>
 
 <script src="assets/js/app.js"></script>
