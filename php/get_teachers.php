@@ -29,7 +29,7 @@ $result = $stmt->get_result();
             <td><?php echo htmlspecialchars($row['name']); ?></td>
             <td><?php echo htmlspecialchars($row['course']); ?></td>
             <td><?php echo htmlspecialchars($row['phone']); ?></td>
-            <td><a class="btn small danger" href="../php/delete_teacher.php?id=<?php echo $row['id']; ?>" onclick="return confirm('Delete this teacher?');">Delete</a></td>
+            <td><a class="btn small danger" href="php/delete_teacher.php?id=<?php echo $row['id']; ?>" onclick="return confirm('Delete this teacher?');">Delete</a></td>
         </tr>
     <?php endwhile; ?>
 <?php endif; ?>
