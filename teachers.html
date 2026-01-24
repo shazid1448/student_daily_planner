@@ -1,47 +1,48 @@
+<!-- teachers.html -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8" />
-    <title>Teachers | Student Daily Planner</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="assets/css/style.css" />
+  <meta charset="UTF-8" />
+  <title>Teachers | Student Daily Planner</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body data-page="teachers">
 
 <header class="topbar">
-    <div class="logo">Student Daily Planner</div>
-    <nav class="nav">
-        <a href="dashboard.html">Dashboard</a>
-        <a href="notes.html">Notes</a>
-        <a href="routine.html">Routine</a>
-        <a href="teachers.html">Teachers</a>
-        <a href="tasks.html">Tasks</a>
-        <a href="php/logout.php" class="logout">Logout</a>
-    </nav>
+  <div class="logo">Student Daily Planner</div>
+  <nav class="nav">
+    <a href="dashboard.html">Dashboard</a>
+    <a href="notes.html">Notes</a>
+    <a href="routine.html">Routine</a>
+    <a href="teachers.html">Teachers</a>
+    <a href="tasks.html">Tasks</a>
+    <a href="#" id="logoutLink" class="logout">Logout</a>
+  </nav>
 </header>
 
 <main class="container">
-    <section>
-        <h1>Teacher List</h1>
+  <section>
+    <h1>Teacher List</h1>
 
-        <form method="post" action="php/add_teacher.php" class="card">
-            <label>Teacher Name*
-                <input type="text" name="name" required />
-            </label>
+    <form id="teacherForm" class="card">
+      <label>Teacher Name*
+        <input type="text" id="teacherName" required />
+      </label>
 
-            <label>Course / Subject
-                <input type="text" name="course" />
-            </label>
+      <label>Course / Subject
+        <input type="text" id="teacherCourse" />
+      </label>
 
-            <label>Phone
-                <input type="text" name="phone" />
-            </label>
+      <label>Phone
+        <input type="text" id="teacherPhone" />
+      </label>
 
-            <button type="submit" class="btn primary">Add Teacher</button>
-        </form>
+      <button type="submit" class="btn primary">Add Teacher</button>
+    </form>
 
-        <div id="teachersContainer" style="margin-top:1rem;"></div>
-    </section>
+    <div id="teachersContainer" style="margin-top:1rem;"></div>
+  </section>
 </main>
 
 <script src="assets/js/app.js"></script>
